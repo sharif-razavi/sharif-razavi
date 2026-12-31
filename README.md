@@ -1,6 +1,6 @@
 # Sharif Razavi | شریف رضوی
 
-I work with data: large-scale data analysis and data security, about ten years.
+I come from fashion and culture, and I work with data: data analysis and data security.
 These days I read and write about one question: **how good is the data before a model sees it?** Persian data gets most of my attention, because good learning material for it is still scarce.
 
 - [persian-data-cleaning](https://github.com/sharif-razavi/persian-data-cleaning) - a hands-on notebook: mixed letters, digits and Jalali dates in two real public datasets
@@ -12,7 +12,7 @@ I keep my notes and exercises public. Corrections are welcome: open an issue.
 
 <div dir="rtl" align="right">
 
-حدود ده سال است با داده کار می‌کنم: تحلیل داده‌های کلان و امنیت داده.
+از دنیای مد و فرهنگ می‌آیم و با داده کار می‌کنم: تحلیل داده و امنیت داده.
 این روزها دربارهٔ یک پرسش می‌خوانم و می‌نویسم: **داده پیش از رسیدن به مدل چقدر خوب است؟** بیشتر سراغ دادهٔ فارسی می‌روم، چون منبع آموزشی خوب برای آن هنوز کم است.
 
 - [persian-data-cleaning](https://github.com/sharif-razavi/persian-data-cleaning) - دفترچهٔ عملی: حرف‌های دوگانه، رقم‌ها و تاریخ شمسی در دو مجموعه‌دادهٔ عمومی و واقعی
